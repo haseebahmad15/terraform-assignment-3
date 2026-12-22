@@ -1,0 +1,8 @@
+# Local .terraform directories
+.terraform/
+# State files (contain sensitive data such as the DB password)
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+.terraform.lock.hcl
